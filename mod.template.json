@@ -11,5 +11,6 @@
   "dependencies": [],
   "modFiles": ["libmindcum.so"],
   "libraryFiles": [],
-  "fileCopies": []
+  "fileCopies": [],
+  "coverImage": "cover.png"
 }

@@ -39,22 +39,22 @@
       "extern/libs/libbeatsaber-hook.so"
     ],
     "bs-cordl": [],
+    "custom-types": [
+      "extern/libs/libcustom-types.so"
+    ],
     "bsml": [
       "extern/libs/libbsml.so"
     ],
     "fmt": [],
     "libil2cpp": [],
-    "paper2_scotland2": [
-      "extern/libs/libpaper2_scotland2.so"
-    ],
-    "custom-types": [
-      "extern/libs/libcustom-types.so"
-    ],
     "tinyxml2": [
       "extern/libs/libtinyxml2.so"
     ],
     "flamingo": [
       "extern/libs/libflamingo.so"
+    ],
+    "paper2_scotland2": [
+      "extern/libs/libpaper2_scotland2.so"
     ],
     "scotland2": [
       "extern/libs/libsl2.so"
