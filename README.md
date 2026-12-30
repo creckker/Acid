@@ -1,9 +1,9 @@
-# MindCum
+# Acid
 
-so.. ma  bois we are going to make your game look fucking rediculus if i spelt that correctly
+This mod creates the psudeo-effect that your playing the game on an acid trip becuase thats corny.
 
-Use `qpm s build` to build
-Same goes for `qpm s copy` and `qpm s qmod`
+Use `qpm2 s build` to build
+Same goes for `qpm2 s copy` and `qpm2 s qmod`
 
 ## Credits
 
