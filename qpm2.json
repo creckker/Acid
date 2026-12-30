@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/QuestPackageManager/QPM.Package/refs/heads/main/qpm.schema.json",
+  "configVersion": "2.0.0",
+  "id": "mindcum",
+  "version": "0.1.0",
+  "additionalData": {
+    "description": "",
+    "author": "",
+    "license": ""
+  },
+  "workspace": {
+    "scripts": {
+      "build": [
+        "powershell ./scripts/build.ps1"
+      ],
+      "clean": [
+        "powershell ./scripts/build.ps1 -clean"
+      ],
+      "copy": [
+        "powershell ./scripts/copy.ps1 $0:?"
+      ],
+      "logcat": [
+        "powershell ./scripts/start-logging.ps1"
+      ],
+      "qmod": [
+        "powershell ./scripts/build.ps1",
+        "powershell ./scripts/createqmod.ps1"
+      ],
+      "restart": [
+        "powershell ./scripts/restart-game.ps1"
+      ],
+      "stack": [
+        "powershell ./scripts/ndk-stack.ps1"
+      ],
+      "tomb": [
+        "powershell ./scripts/pull-tombstone.ps1"
+      ]
+    },
+    "outBinaries": [
+      "build/libmindcum.so"
+    ],
+    "toolchainOut": "toolchain.json",
+    "cmake": true
+  },
+  "qmod": {
+    "output": "./MindCum.qmod",
+    "template": "mod.template.json",
+    "searchDirs": [
+      "./build",
+      "./extern/libs"
+    ],
+    "includeFiles": [],
+    "id": "mindcum"
+  },
+  "dependencies": {
+    "beatsaber-hook": {
+      "versionRange": "^10.1.0"
+    },
+    "bsml": {
+      "versionRange": "^0.7.1"
+    },
+    "bs-cordl": {
+      "versionRange": "^4700.0.0"
+    },
+    "paper2_scotland2": {
+      "versionRange": "^4.9.0"
+    },
+    "scotland2": {
+      "versionRange": "^0.2.0"
+    }
+  },
+  "devDependencies": {},
+  "dependenciesDirectory": "extern",
+  "sharedDirectory": "shared"
+}
